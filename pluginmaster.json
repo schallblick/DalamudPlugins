@@ -37,5 +37,46 @@
     "DownloadLinkTesting": "https://github.com/schallblick/VisiBiS/releases/download/v1.0.0/latest.zip",
     "IconUrl": "https://raw.githubusercontent.com/schallblick/VisiBiS/main/assets/icon.png",
     "Changelog": "**Full Changelog**: https://github.com/schallblick/VisiBiS/commits/v1.0.0"
+  },
+  {
+    "Author": "schallblick",
+    "Name": "VisiGate",
+    "InternalName": "VisiGate",
+    "Punchline": "One-stop checklist of FFXIV endgame dungeons, trials, raids, roulettes, unlock chains, and high-end iLvl readiness.",
+    "Description": "VisiGate tracks your unlocked endgame dungeons, trials, raids, and Duty Roulettes (Expert, Level Cap, High-Level, Trials, Normal/Alliance Raids, Mentor) so you never miss optional content. For locked duties, it maps the prerequisite quest chain with one-click questgiver map flag and teleport (standalone or via Lifestream). Pair with VisiBiS to simulate exact gear upgrades needed to meet entry and community-recommended learning item levels.",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/schallblick/VisiGate",
+    "Tags": [
+      "raid",
+      "trial",
+      "savage",
+      "extreme",
+      "ultimate",
+      "ilevel",
+      "unlock",
+      "quest",
+      "visibis",
+      "utility"
+    ],
+    "CategoryTags": [
+      "utility",
+      "jobs"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798538304,
+    "DownloadLinkInstall": "https://github.com/schallblick/VisiGate/releases/download/v1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/schallblick/VisiGate/releases/download/v1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/schallblick/VisiGate/releases/download/v1.0.0/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/schallblick/VisiGate/main/assets/icon.png",
+    "Changelog": "**Full Changelog**: https://github.com/schallblick/VisiGate/commits/v1.0.0"
   }
 ]
