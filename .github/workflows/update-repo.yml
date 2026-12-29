@@ -1,0 +1,47 @@
+name: Update Dalamud Plugin Repository
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  push:
+    branches: [ main ]
+    paths:
+      - 'plugins.json'
+      - 'scripts/generate_pluginmaster.py'
+      - '.github/workflows/update-repo.yml'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [ plugin-released ]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    name: Regenerate pluginmaster.json
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate pluginmaster.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_pluginmaster.py
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet pluginmaster.json; then
+            echo "pluginmaster.json is already up to date."
+          else
+            git add pluginmaster.json
+            git commit -m "chore(repo): update pluginmaster.json"
+            git push
+          fi

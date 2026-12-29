@@ -1,0 +1,16 @@
+[
+  {
+    "owner": "schallblick",
+    "repo": "VisiBiS",
+    "internalName": "VisiBiS",
+    "manifestAsset": "VisiBiS.json",
+    "zipAsset": "latest.zip"
+  },
+  {
+    "owner": "schallblick",
+    "repo": "VisiGate",
+    "internalName": "VisiGate",
+    "manifestAsset": "VisiGate.json",
+    "zipAsset": "latest.zip"
+  }
+]
