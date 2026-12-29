@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "Author": "schallblick",
+    "Name": "VisiBiS",
+    "InternalName": "VisiBiS",
+    "Punchline": "Browse FFXIV Best-in-Slot gearsets, melds, and progress in-game.",
+    "Description": "VisiBiS fetches Best-in-Slot (BiS) gearsets for every combat job and raid tier from The Balance, XIVGear, and Etro, displaying items, slot-by-slot melds, food, stats, prioritized next upgrades, and an exportable materia shopping list with read-only inventory/equipped progress tracking.",
+    "AssemblyVersion": "1.0.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/schallblick/VisiBiS",
+    "Tags": [
+      "bis",
+      "gear",
+      "raid",
+      "materia",
+      "xivgear",
+      "etro",
+      "balance",
+      "utility"
+    ],
+    "CategoryTags": [
+      "utility",
+      "jobs"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798538223,
+    "DownloadLinkInstall": "https://github.com/schallblick/VisiBiS/releases/download/v1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/schallblick/VisiBiS/releases/download/v1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/schallblick/VisiBiS/releases/download/v1.0.0/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/schallblick/VisiBiS/main/assets/icon.png",
+    "Changelog": "**Full Changelog**: https://github.com/schallblick/VisiBiS/commits/v1.0.0"
+  }
+]
